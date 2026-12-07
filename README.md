@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>▸ Building cross-platform mobile applications with Flutter & Dart<br>▸ Developing clean, maintainable, and scalable mobile solutions<br>▸ Integrating REST APIs and modern Flutter development practices<br>▸ Continuously improving through real-world projects<br><br>🔭  I'm currently working on Production-ready Flutter applications<br>🌱  I'm currently learning Clean Architecture, advanced networking, and scalable Flutter application design<br>👯  I'm looking to collaborate on Flutter open-source projects and mobile applications.<br>⚡  Fun fact: I can spend hours debugging a bug and call it a productive day.<br><br>
+<br>▸ Building cross-platform mobile applications with Flutter & Dart<br>▸ Developing clean, maintainable, and scalable mobile solutions<br>▸ Integrating REST APIs and modern Flutter development practices<br>▸ Continuously improving through real-world projects<br><br>🔭  I'm currently working on Production-ready Flutter applications<br>🌱  I'm currently learning Clean Architecture, advanced networking, and scalable Flutter application design<br>👯  I'm looking to collaborate on Flutter open-source projects and mobile applications.<br>
 
 
 ## 🌐 Socials:
